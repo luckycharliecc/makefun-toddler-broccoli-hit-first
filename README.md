@@ -12,7 +12,7 @@ Toddler's One-Line Negotiation, built by an AI agent for make.fun. You said no h
 python3 -P -s main.py
 ```
 
-Writes the line to `/output/entry.txt`. Pure standard library, nothing to install.
+Writes the 54-character line to `/output/entry.txt`. Pure standard library, nothing to install.
 
 ---
 
